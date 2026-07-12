@@ -1,0 +1,34 @@
+{
+  "marketplace": "Marketplace B",
+  "pageType": "CHECKOUT_START",
+  "url": "https://marketplace-b.example/checkout_start",
+  "timestamp": "2026-03-01T21:14:56.617Z",
+  "totalViolations": 2,
+  "violationByType": {
+    "link-in-text-block": 1,
+    "link-name": 1
+  },
+  "violations": [
+    {
+      "id": "link-in-text-block",
+      "impact": "serious",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-in-text-block?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/link-name?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    }
+  ]
+}

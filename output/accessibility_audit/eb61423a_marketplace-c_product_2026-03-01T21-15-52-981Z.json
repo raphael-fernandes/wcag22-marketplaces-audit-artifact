@@ -1,0 +1,50 @@
+{
+  "marketplace": "Marketplace C",
+  "pageType": "PRODUCT",
+  "url": "https://marketplace-c.example/product",
+  "timestamp": "2026-03-01T21:15:52.981Z",
+  "totalViolations": 2,
+  "violationByType": {
+    "aria-command-name": 1,
+    "color-contrast": 1
+  },
+  "violations": [
+    {
+      "id": "aria-command-name",
+      "impact": "serious",
+      "description": "Ensure every ARIA button, link and menuitem has an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-command-name?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    }
+  ]
+}

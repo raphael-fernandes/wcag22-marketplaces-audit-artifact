@@ -1,0 +1,5 @@
+Analysis Date: 2026-04-05T20:29:39.536Z
+Node Version: v24.4.0
+Axe-Core Version: 4.11.0
+Total Valid Snapshots: 23
+Marketplaces: Marketplace A, Marketplace B, Marketplace D, Marketplace C

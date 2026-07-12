@@ -1,0 +1,77 @@
+{
+  "marketplace": "Marketplace A",
+  "pageType": "HOME",
+  "url": "https://marketplace-a.example/home",
+  "timestamp": "2026-03-01T21:11:56.514Z",
+  "totalViolations": 4,
+  "violationByType": {
+    "aria-hidden-focus": 1,
+    "color-contrast": 1,
+    "nested-interactive": 1,
+    "svg-img-alt": 1
+  },
+  "violations": [
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-hidden-focus?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": "serious",
+      "description": "Ensure interactive controls are not nested as they are not always announced by screen readers or can cause focus problems for assistive technologies",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/nested-interactive?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "svg-img-alt",
+      "impact": "serious",
+      "description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/svg-img-alt?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    }
+  ]
+}

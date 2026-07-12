@@ -1,0 +1,9 @@
+{
+  "marketplace": "Marketplace B",
+  "pageType": "LOGIN",
+  "url": "https://marketplace-b.example/login",
+  "timestamp": "2026-03-01T21:26:56.300Z",
+  "totalViolations": 0,
+  "violationByType": {},
+  "violations": []
+}

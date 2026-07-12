@@ -1,0 +1,11 @@
+{
+  "transactional": {
+    "meanWAB": 46.90909090909091,
+    "count": 11
+  },
+  "informational": {
+    "meanWAB": 184.41666666666666,
+    "count": 12
+  },
+  "diffPercent": -74.56352955675143
+}

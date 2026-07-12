@@ -1,0 +1,91 @@
+{
+  "marketplace": "Marketplace D",
+  "pageType": "HOME",
+  "url": "https://marketplace-d.example/home",
+  "timestamp": "2026-03-01T21:16:57.934Z",
+  "totalViolations": 6,
+  "violationByType": {
+    "aria-command-name": 1,
+    "button-name": 1,
+    "color-contrast": 1,
+    "frame-title": 1,
+    "select-name": 1,
+    "target-size": 1
+  },
+  "violations": [
+    {
+      "id": "aria-command-name",
+      "impact": "serious",
+      "description": "Ensure every ARIA button, link and menuitem has an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/aria-command-name?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "description": "Ensure buttons have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/button-name?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "frame-title",
+      "impact": "serious",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/frame-title?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "select-name",
+      "impact": "critical",
+      "description": "Ensure select element has an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/select-name?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]"
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "description": "Ensure touch targets have sufficient size and space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/target-size?application=playwright",
+      "nodes": [
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]",
+        "[node HTML redacted for anonymization]"
+      ]
+    }
+  ]
+}
